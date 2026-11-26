@@ -1,0 +1,9 @@
+usfq\bdd\demo\Models\Cliente.class
+usfq\bdd\demo\Dto\ReservaDetalladoDto.class
+usfq\bdd\demo\Repository\ClienteRepository.class
+usfq\bdd\demo\Models\Recurso.class
+usfq\bdd\demo\Models\Reserva.class
+usfq\bdd\demo\DemoApplication.class
+usfq\bdd\demo\Controller\ClienteController.class
+usfq\bdd\demo\Controller\ReservaController.class
+usfq\bdd\demo\Dto\ReservaRequestDto.class
